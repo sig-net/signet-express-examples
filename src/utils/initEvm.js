@@ -2,7 +2,7 @@ const { createPublicClient, createWalletClient, http } = require('viem');
 const { privateKeyToAccount } = require('viem/accounts');
 const { sepolia } = require('viem/chains');
 const { useEnv } = require('./useEnv');
-const { contracts } = require('signet.js');
+const { contracts } = require('@sig-net/signet.js');
 
 /**
  * Initialize EVM clients for server-side use
