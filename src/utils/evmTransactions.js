@@ -29,7 +29,7 @@ const createSignRequestAndWaitSignature = async ({
   const rsvSignature = await chainSigContract.sign({
     payload: new Uint8Array(Array(32).fill().map(() => Math.floor(Math.random() * 256))),
     path: '',
-    key_version: 0,
+    key_version: 2,
   }, {
     sign: {
       algo: '',
@@ -61,7 +61,7 @@ const createSignRequest = async ({
     {
       payload: new Uint8Array(Array(32).fill().map(() => Math.floor(Math.random() * 256))),
       path: '',
-      key_version: 0,
+      key_version: 2,
     },
     {
       sign: {
